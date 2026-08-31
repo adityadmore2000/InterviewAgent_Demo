@@ -1,0 +1,6 @@
+[submodule "InterviewAgent_BE"]
+	path = InterviewAgent_BE
+	url = git@github-adi:adityadmore2000/InterviewAgent_Demo_BE.git
+[submodule "InterviewAgent_FE"]
+	path = InterviewAgent_FE
+	url = git@github-adi:adityadmore2000/InterviewAgent_Demo_FE.git
